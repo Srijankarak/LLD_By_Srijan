@@ -8,10 +8,10 @@ class House:
 
 class Arjun:
     def __init__(self, house):
-        self.house = house
+        self.ghar = house
 
     def show_home_address(self):
-        print("At", self.house.get_address())
+        print("At", self.ghar.get_address())
 
 
 home = House("12 MG Road")
